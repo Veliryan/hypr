@@ -3,13 +3,13 @@
 ------------------
 
 hl.monitor({
-	output = "DP-1",
+	output = "DP-4",
 	mode = "3840x2160@144",
 	position = "0x0",
 	scale = "1.5",
 })
 hl.monitor({
-	output = "HDMI-A-1",
+	output = "HDMI-A-2",
 	mode = "1920x1080@60",
 	position = "320x1440",
 	scale = "1.0",
@@ -20,7 +20,7 @@ hl.monitor({
 ---------------------
 
 local terminal = "ghostty"
-local fileManager = terminal .. " -e yazi"
+local fileManager = "thunar"
 
 local menu = "noctalia msg panel-toggle launcher"
 local screenShot = "noctalia msg screenshot-region"
@@ -35,7 +35,7 @@ local lockAndSuspend = "noctalia msg session lock-and-suspend"
 
 hl.on("hyprland.start", function()
 	hl.exec_cmd("noctalia")
-	hl.exec_cmd("discord")
+	hl.exec_cmd("vesktop")
 	hl.exec_cmd("steam")
 end)
 
@@ -45,8 +45,8 @@ end)
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
-hl.env("EDITOR", "nvim")
-hl.env("VISUAL", "nvim")
+hl.env("EDITOR", "zed")
+hl.env("VISUAL", "zed")
 
 -----------------------
 ---- LOOK AND FEEL ----
